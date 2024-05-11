@@ -1,0 +1,11 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+mne = "1.6.1"
+pandas = "2.2.1"
+pyarrow = "15.0.1"
+
+[dev-packages]
