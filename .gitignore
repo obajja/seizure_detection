@@ -2,4 +2,4 @@ raw_data/bkp
 raw_data/patients/*
 workspace-legacy
 .idea
-data/*
+workspace/data/
